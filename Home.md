@@ -19,9 +19,9 @@ Your subscription link is: https://sakion.top/proxy.yaml, Using ACL4SSR_Extend_M
 
 Before conversion: https://sakion.top/proxy.yaml
 
-After conversion: https://api.dler.io/sub?target=clash&new_name=true&url=https://sakion.top/proxy.yaml&insert=false&config=https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online.ini
+After conversion: https://sub.xeton.dev/sub?target=clash&new_name=true&url=https://sakion.top/proxy.yaml&insert=false&config=https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online.ini
 
-Modified: https://api.dler.io/sub?target=clash&new_name=true&url=https://sakion.top/proxy.yaml&insert=false&config=https://sakion.top/Clash-Rule-Set/ACL4SSR_Extend.ini
+Modified: https://sub.xeton.dev/sub?target=clash&new_name=true&url=https://sakion.top/proxy.yaml&insert=false&config=https://sakion.top/Clash-Rule-Set/ACL4SSR_Extend.ini
 
 ## FAQ
 Q: How should I choose a configuration?
