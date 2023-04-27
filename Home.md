@@ -26,4 +26,4 @@ Modified: https://api.dler.io/sub?target=clash&new_name=true&url=https://sakion.
 ## FAQ
 Q: How should I choose a configuration?
 
-A: If you are using Clash on your computer, we recommend using ACL4SSR_Extend_Config.ini. If your Clash is a Clash Meta kernel, we recommend that you use ACL4SSR_Extend_Meta_Config.ini. If you are using Clash on your mobile device, we recommend using ACL4SSR_Extend.ini. If your Clash is a Clash Meta kernel, we recommend that you use ACL4SSR_Extend_Meta.ini.
+A: If you are using Clash kernel, we recommend using ACL4SSR_Extend_Config.ini. If your Clash is a Clash Meta kernel, we recommend that you use ACL4SSR_Extend_Meta_Config.ini.
