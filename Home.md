@@ -33,3 +33,4 @@ Q: Why did I use the configuration but my DNS leaked?
 
 A: If you use anti advertising applications such as AdGuard Home, you maybe exposed to DNS leak.
 If your TUN mode configuration is incorrect, it can also lead to DNS leak! The most common is that the Clash adapter uses a DNS address hijacked by Clash, while your main adapter does not use it.
+If you are using a transparent proxy, you may need to disable IPV6 in the controller or configuration file. Because IPV6 may also cause your DNS to leak! Using our TPROXY configuration will automatically shut down IPV6 for your safety reasons.
