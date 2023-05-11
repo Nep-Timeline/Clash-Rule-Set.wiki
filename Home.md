@@ -34,3 +34,5 @@ Q: Why did I use the configuration but my DNS leaked?
 
 A: If you use anti advertising applications such as AdGuard Home, you maybe exposed to DNS leak.
 If your TUN mode configuration is incorrect, it can also lead to DNS leak! The most common is that the Clash adapter uses a DNS address hijacked by Clash, while your main adapter does not use it.
+
+Reminder: Please use the IPv6 function of Box 4 Magisk with caution as it may cause DNS leak
