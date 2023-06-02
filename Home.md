@@ -29,7 +29,7 @@ Q: How should I choose a configuration?
 
 A: If you are using Clash kernel, we recommend using ACL4SSR_Extend_Config.ini. If your Clash is a Clash Meta kernel, we recommend that you use Meta_Config.ini.
 If you do not want the configuration file to overwrite your settings, you can remove _Config identification.
-Tip: RedirHostini is not recommended, and this configuration is only working in the Clash Meta kernel.
+Tip: RedirHost.ini is not recommended, and this configuration is only working in the Clash Meta kernel.
 
 Q: Why is RedirHost not recommended?
 
