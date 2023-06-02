@@ -5,7 +5,6 @@ Rule Set for Clash Kernel.
 *   **Ad Block**
 *   **Auto Selection**
 *   **No DNS Leak**
-*   **Steam Supported**
 
 ### Prerequisites
 Clash Subscription conversion, Client with Clash(or Clash Meta) kernel
