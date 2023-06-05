@@ -28,11 +28,6 @@ Q: How should I choose a configuration?
 
 A: If you are using Clash kernel, we recommend using ACL4SSR_Extend_Config.ini. If your Clash is a Clash Meta kernel, we recommend that you use Meta_Config.ini.
 If you do not want the configuration file to overwrite your settings, you can remove _Config identification.
-Tip: RedirHost.ini is not recommended, and this configuration is only working in the Clash Meta kernel.
-
-Q: Why is RedirHost not recommended?
-
-A: Because compared to RedirHost, FakeIP is more secure. However, if you only want faster speed, then RedirHost's parsing speed will be faster than FakeIP. Of course, the specific speed depends on your operator and proxy server provider
 
 Q: Why did I use the configuration but my DNS leaked?
 
