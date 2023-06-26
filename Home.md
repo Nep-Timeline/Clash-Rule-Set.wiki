@@ -19,9 +19,9 @@ Your subscription link is: https://sakion.top/proxy.yaml, Using Meta.ini configu
 
 Before conversion: https://sakion.top/proxy.yaml
 
-After conversion: https://sub.xeton.dev/sub?target=clash&url=https://sakion.top/proxy.yaml&config=https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online.ini
+After conversion: https://sub.xeton.dev/sub?target=clash&udp=true&url=https://sakion.top/proxy.yaml&config=https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online.ini
 
-Modified: https://sub.xeton.dev/sub?target=clash&url=https://sakion.top/proxy.yaml&config=https://sakion.top/Clash-Rule-Set/Meta.ini
+Modified: https://sub.xeton.dev/sub?target=clash&udp=true&url=https://sakion.top/proxy.yaml&config=https://sakion.top/Clash-Rule-Set/Meta.ini
 
 ## FAQ
 Q: How should I choose a configuration?
