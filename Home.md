@@ -21,8 +21,6 @@ Before conversion: https://sakion.top/proxy.yaml
 
 Modified: https://sub.xeton.dev/sub?target=clash&udp=true&url=https://sakion.top/proxy.yaml&config=https://sakion.top/Clash-Rule-Set/Meta.ini
 
-                                                              |        Your Proxy         |
-
 ## FAQ
 Q: How should I choose a configuration?
 
